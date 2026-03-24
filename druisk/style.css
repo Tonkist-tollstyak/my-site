@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    transition: .3s;
+}
+
+header {
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+#songList {
+    padding: 10px;
+}
+
+.song {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.hiddenChords .chord {
+    display: none;
+}
+
+.chord {
+    color: #ff7a00;
+    font-weight: bold;
+}
+
+.songText {
+    white-space: pre-wrap;
+}
+
+.controls {
+    position: sticky;
+    top: 0;
+    background: inherit;
+    padding: 10px;
+}
+
+/* темы */
+
+.theme-dark {
+    background: #111;
+    color: #fff;
+}
+
+.theme-light {
+    background: #fff;
+    color: #000;
+}
+
+.theme-1 {
+    background: #575757;
+    color: #B7EFFF;
+}
+
+.theme-2 {
+    background: #E2D797;
+    color: #721E1E;
+}
+
+.theme-3 {
+    background: #FAFFBA;
+    color: #83C082;
+}
+
+.theme-4 {
+    background: #FFED86;
+    color: #949CFF;
+}
+
+.theme-5 {
+    background: #FF5A96;
+    color: #FFF6CF;
+}
+
+.theme-6 {
+    background: #430119;
+    color: #FFD2EB;
+}
+
+.theme-7 {
+    background: #815E35;
+    color: #FDFBD7;
+}
+
+.theme-8 {
+    background: #F3FF84;
+    color: #4E0D87;
+}
+
+.theme-9 {
+    background: #F2749B;
+    color: #CCE5FF;
+}

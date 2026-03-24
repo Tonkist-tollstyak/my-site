@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+
+    <header>
+        <input id="search" placeholder="поиск">
+        <button onclick="search()">поиск</button>
+
+        <select id="fontSelect" onchange="changeFont()">
+            <option value="sans-serif">Sans</option>
+            <option value="serif">Serif</option>
+            <option value="monospace">Mono</option>
+            <option value="cursive">Cursive</option>
+        </select>
+
+        <select id="themeSelect" onchange="changeTheme()">
+            <option value="theme-dark">Тёмная</option>
+            <option value="theme-light">Светлая</option>
+            <option value="theme-1">1</option>
+            <option value="theme-2">2</option>
+            <option value="theme-3">3</option>
+            <option value="theme-4">4</option>
+            <option value="theme-5">5</option>
+            <option value="theme-6">6</option>
+            <option value="theme-7">7</option>
+            <option value="theme-8">8</option>
+            <option value="theme-9">9</option>
+        </select>
+    </header>
+
+    <div id="songList"></div>
+
+    <div id="songView" style="display:none">
+
+        <div class="controls">
+            <button onclick="toggleChords()">Аккорды</button>
+            <button onclick="changeFontSize(2)">A+</button>
+            <button onclick="changeFontSize(-2)">A-</button>
+            <button onclick="transpose(1)">+тон</button>
+            <button onclick="transpose(-1)">-тон</button>
+        </div>
+
+        <div id="songText" class="songText"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
